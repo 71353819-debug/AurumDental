@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurum Dental Studio | Estética Dental Boutique & Diagnóstico 3D</title>
+    <meta name="description" content="Diseño de sonrisa digital y odontología boutique de alta gama. Reserva tu sesión de valoración 3D 100% gratuita y sin compromiso en Aurum Dental Studio.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" href="https://static.vecteezy.com/system/resources/thumbnails/052/648/095/small/3d-model-of-a-human-tooth-in-a-neutral-position-png.png">
+</head>
+<body>
+
+    <!-- Header / Nav -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">AURUM</span> DENTAL
+            </a>
+            <nav class="main-nav">
+                <a href="#experiencia">La Experiencia</a>
+                <a href="#servicios">Tratamientos</a>
+                <a href="#testimonios">Opiniones</a>
+                <a href="#faq">Preguntas</a>
+            </nav>
+            <div class="header-actions">
+                <a href="#reserva" class="btn btn-secondary">Valoración Gratis</a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Abrir menú de navegación">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Menu -->
+    <div class="mobile-menu">
+        <a href="#experiencia" onclick="toggleMobileMenu()">La Experiencia</a>
+        <a href="#servicios" onclick="toggleMobileMenu()">Tratamientos</a>
+        <a href="#testimonios" onclick="toggleMobileMenu()">Opiniones</a>
+        <a href="#faq" onclick="toggleMobileMenu()">Preguntas</a>
+        <a href="#reserva" class="btn btn-primary" onclick="toggleMobileMenu()">Valoración Gratis</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="badge-container">
+                    <span class="badge badge-gold"><i class="fa-solid fa-star"></i> Clínica Boutique de Autor</span>
+                    <span class="badge badge-dark">Google Review 4.9 ★★★★★</span>
+                </div>
+                <h1 class="hero-title">Vuelve a sonreír con la seguridad y el prestigio que mereces.</h1>
+                <p class="hero-subtitle">Diseño de sonrisa digital y tratamientos de alta gama adaptados a ti. Agenda una valoración de cortesía 100% personalizada con tecnología de escaneo 3D, sin ningún compromiso.</p>
+                <div class="hero-cta-wrapper">
+                    <a href="#reserva" class="btn btn-primary btn-large">Quiero mi Valoración Gratuita <i class="fa-solid fa-arrow-right"></i></a>
+                    <span class="cta-microcopy"><i class="fa-regular fa-clock"></i> Solo 15 sesiones de cortesía disponibles este mes.</span>
+                </div>
+                <div class="hero-highlights">
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Garantía de Autor</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-microscope"></i>
+                        <span>Tecnología 3D</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-couch"></i>
+                        <span>Cero Dolor</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <!-- Media Suggestion Card inside Visual Area -->
+                <div class="visual-wrapper">
+                    <div class="media-placeholder-lux">
+                        <img src="https://www.shutterstock.com/image-photo/vertical-view-dentist-room-blue-600nw-2668742703.jpg" alt="dental"
+                        style="width: 300px; height: 355px; margin: auto;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agitation Section (The Problem) -->
+    <section id="problema" class="problem-section">
+        <div class="section-container">
+            <span class="section-subtitle">¿Te sientes identificado?</span>
+            <h2 class="section-title">El impacto invisible de una sonrisa con la que no estás cómodo</h2>
+            <p class="section-intro">Muchos de nuestros pacientes pospusieron su cambio de vida durante años debido a dudas que hoy en día tienen solución. ¿Te ocurre algo de esto?</p>
+            
+            <div class="problem-grid">
+                <!-- Problem Card 1 -->
+                <div class="problem-card">
+                    <div class="card-icon"><i class="fa-solid fa-face-frown-open"></i></div>
+                    <h3>Inseguridad al sonreír o en fotos</h3>
+                    <p>Evitas salir en las fotos de eventos importantes o te cubres la boca con la mano al reírte. Sientes que tus dientes no reflejan tu éxito profesional ni tu verdadera personalidad.</p>
+                </div>
+                <!-- Problem Card 2 -->
+                <div class="problem-card">
+                    <div class="card-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3>Ansiedad o miedo al dolor</h3>
+                    <p>El sonido de la clínica tradicional y los tratamientos molestos del pasado te hacen postergar tu salud. El miedo a sentir dolor te frena a dar el primer paso.</p>
+                </div>
+                <!-- Problem Card 3 -->
+                <div class="problem-card">
+                    <div class="card-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <h3>Temor a resultados artificiales</h3>
+                    <p>Te preocupa gastar tiempo y dinero para terminar con unos dientes demasiado blancos, artificiales o que no encajen de manera natural con tu fisionomía facial.</p>
+                </div>
+            </div>
+
+            <!-- Media Suggestion for Problem Section -->
+            <div class="media-suggestion-box">
+                <div class="suggestion-text">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="experiencia" class="solution-section">
+        <div class="section-container">
+            <span class="section-subtitle">Nuestra Diferencia</span>
+            <h2 class="section-title">El concepto Boutique: Tu salud dental rediseñada</h2>
+            <p class="section-intro">En Aurum Dental Studio no hacemos consultas masivas. Diseñamos tratamientos estéticos de precisión bajo un protocolo exclusivo que respeta tu tiempo y tranquilidad.</p>
+            
+            <div class="solution-features">
+                <!-- Solution Feature 1 -->
+                <div class="solution-item">
+                    <div class="solution-icon-box">
+                        <i class="fa-solid fa-fingerprint"></i>
+                    </div>
+                    <div class="solution-text-box">
+                        <h3>Diagnóstico Digital 3D de Alta Precisión</h3>
+                        <p>Utilizamos escáneres intraorales avanzados para crear un mapa tridimensional exacto de tu boca en segundos. Sin pastas molestas en el paladar, sin náuseas y con total nitidez.</p>
+                    </div>
+                </div>
+                <!-- Solution Feature 2 -->
+                <div class="solution-item">
+                    <div class="solution-icon-box">
+                        <i class="fa-solid fa-chess-king"></i>
+                    </div>
+                    <div class="solution-text-box">
+                        <h3>Protocolo de Autor (Cita Individual)</h3>
+                        <p>Reservamos el gabinete y el tiempo del especialista exclusivamente para ti. Sin salas de espera llenas, sin prisas en la atención y en un entorno de privacidad absoluta.</p>
+                    </div>
+                </div>
+                <!-- Solution Feature 3 -->
+                <div class="solution-item">
+                    <div class="solution-icon-box">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <div class="solution-text-box">
+                        <h3>Sedación Consciente y Odontología sin Dolor</h3>
+                        <p>Ofrecemos la posibilidad de realizar tus tratamientos mientras descansas plácidamente bajo una sedación controlada por anestesiólogos, despertándote con tu tratamiento completado.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Media Suggestion for Solution Section -->
+            <div class="media-suggestion-box">
+                <i class="fa-solid fa-circle-play"></i>
+                <div class="suggestion-text">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Services Section -->
+    <section id="servicios" class="services-section">
+        <div class="section-container">
+            <span class="section-subtitle">Tratamientos Especializados</span>
+            <h2 class="section-title">Soluciones estéticas que combinan arte y ciencia dental</h2>
+            <p class="section-intro">Dominamos las técnicas más avanzadas de la odontología moderna para conseguir resultados naturales, duraderos y armónicos.</p>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-wand-magic"></i></div>
+                    <h3>Diseño de Sonrisa Digital</h3>
+                    <p>Planificamos tu sonrisa digitalmente a partir de la simetría de tus facciones. Podrás ver y probar tu nueva sonrisa en una simulación real antes de empezar.</p>
+                    <span class="service-benefit"><i class="fa-solid fa-circle-check"></i> Beneficio: Cero sorpresas, control absoluto del resultado.</span>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-align-center"></i></div>
+                    <h3>Ortodoncia Invisible Premium</h3>
+                    <p>Alineadores de poliuretano médico transparentes y removibles. Nadie notará que los llevas puestos mientras guían tus dientes hacia la posición perfecta.</p>
+                    <span class="service-benefit"><i class="fa-solid fa-circle-check"></i> Beneficio: Higiene impecable y estética discreta en tu día a día.</span>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-tooth"></i></div>
+                    <h3>Implantología Inmediata</h3>
+                    <p>Colocación de implantes de titanio y dientes fijos en el mismo día. Recupera la función masticatoria y la estética de inmediato, reduciendo los tiempos de espera.</p>
+                    <span class="service-benefit"><i class="fa-solid fa-circle-check"></i> Beneficio: Regresas a casa con tu sonrisa completa en una sola cita.</span>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-gem"></i></div>
+                    <h3>Carillas y Microcarillas de Porcelana</h3>
+                    <p>Láminas ultrafinas de porcelana pura esculpidas artesanalmente que corrigen forma, color y posición de los dientes de forma definitiva y ultra-natural.</p>
+                    <span class="service-benefit"><i class="fa-solid fa-circle-check"></i> Beneficio: Sonrisa impecable y resistente a las manchas para siempre.</span>
+                </div>
+            </div>
+
+            <!-- Media Suggestion for Services -->
+            <div class="media-suggestion-box">
+                <img src="https://dentalparacual.com/wp-content/uploads/2023/10/Caso-Vitique-3_Caso-Vitique-3-copia-6-min.jpg" alt="diente"
+                style="width: 150px; height: 150px; border-radius: 40px;">
+                <img src="https://st5.depositphotos.com/62628780/65268/i/950/depositphotos_652681646-stock-photo-portrait-senior-woman-smiling-healthy.jpg" alt="anciana sonriendo"
+                style="width: 160px; height: 200px; border-radius: 20px;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEfnEs2vMbosgO-uN5sYK6srpajH6Q2qgVwA&s" alt="ortodoncia"
+                style="border-radius: 15px; height: 200px; width: 200px;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe4P1ZUJnjq6J3DvK1gBAHKA0gwuNc7X7uUQ&s" alt="dientes fijados con titanio"
+                style="height: 200px; width: 160px; border-radius: 20px;">
+                <img src="https://clinicadentaldrmancebo.com/wp-content/uploads/microcarillas.jpg" alt="microcarillas de porcelana"
+                style="height: 200px; width:260px; border-radius: 20px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section id="testimonios" class="social-proof-section">
+        <div class="section-container">
+            <span class="section-subtitle">Casos de Éxito</span>
+            <h2 class="section-title">Sonrisas que transforman vidas</h2>
+            <p class="section-intro">La mayor satisfacción de nuestro equipo es ver la evolución de la seguridad y autoestima de quienes confían en nosotros.</p>
+            
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="testimonial-text">"Siempre postergué arreglarme la boca por pánico al dolor. En Aurum me explicaron el diagnóstico en una pantalla 3D y decidí hacerlo con sedación consciente. No me enteré de nada del tratamiento y ahora no puedo parar de sonreír. El trato boutique marca la diferencia."</p>
+                    <div class="patient-info">
+                        <div class="patient-avatar">
+                            <img src="https://st.depositphotos.com/1010146/3572/i/450/depositphotos_35726773-stock-photo-happy-teenage-laugh-closeup.jpg" alt="chico random"
+                            style="width: 50px; height: 40px; border-radius: 120px;">
+                        </div>
+                        <div>
+                            <h4>Ignacio Valenzuela</h4>
+                            <span>Socio Consultor de Negocios</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="testimonial-text">"Buscaba un resultado muy natural y me aterraba la idea de quedar con dientes artificiales. El diseño digital previo me dio muchísima tranquilidad. Ver cómo quedarían mis carillas antes de ponerlas fue clave. El resultado final superó mis expectativas."</p>
+                    <div class="patient-info">
+                        <div class="patient-avatar">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzH5_hnWukDSenSa-5ou39Dmmp2svmhMn82w&s" alt="chica random"
+                            style="width: 40px; height: 40px; border-radius: 100px;">
+                        </div>
+                        <div>
+                            <h4>Elena Rostova</h4>
+                            <span>Directora Creativa & Diseñadora</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certification Badges -->
+            <div class="certifications-container">
+                <p class="cert-title">Certificados e Instituciones Aliadas</p>
+                <div class="cert-logos">
+                    <div class="cert-logo-item"><i class="fa-solid fa-award"></i> AACD Member</div>
+                    <div class="cert-logo-item"><i class="fa-solid fa-award"></i> Invisalign Diamond Provider</div>
+                    <div class="cert-logo-item"><i class="fa-solid fa-award"></i> SEPES Certificado</div>
+                    <div class="cert-logo-item"><i class="fa-solid fa-award"></i> BTI Biotechnology Institute</div>
+                </div>
+            </div>
+
+            <!-- Media Suggestion for Social Proof -->
+            <div class="media-suggestion-box">
+                <i class="fa-solid fa-video"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="section-container">
+            <span class="section-subtitle">Preguntas Frecuentes</span>
+            <h2 class="section-title">Resolvemos tus dudas con total transparencia</h2>
+            <p class="section-intro">Queremos que te sientas seguro desde antes de entrar por la puerta. Aquí tienes las respuestas a las consultas más habituales.</p>
+            
+            <div class="faq-accordion">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿En qué consiste realmente la primera cita de valoración gratuita?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Es una sesión exclusiva de 45 minutos. Te realizaremos un escaneo digital 3D de alta precisión y un estudio fotográfico completo. Con esta información, el especialista diseñará una propuesta de tratamiento y un presupuesto personalizado, explicándote detalladamente tus opciones. Todo sin compromiso y de forma totalmente gratuita.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿De verdad no tiene costo ni compromiso el diagnóstico digital?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Totalmente. Creemos que la mejor manera de que tomes una decisión informada es conociendo el estado real de tu boca y el resultado potencial de tu tratamiento de antemano. No tienes ninguna obligación de iniciar el tratamiento con nosotros tras esta sesión.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cómo ayuda la sedación consciente a pacientes con ansiedad dental?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>La sedación consciente consiste en la administración de fármacos por vía endovenosa controlados de principio a fin por un médico anestesiólogo. Te sumerges en un estado de profunda relajación física y mental, libre de ansiedad. Sigues consciente y puedes responder a estímulos, pero no percibes el paso del tiempo ni experimentas dolor o estrés.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 4 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Qué facilidades de pago o financiación ofrecen para tratamientos de alta gama?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Para hacer más accesible tu plan de tratamiento, ofrecemos financiamiento a medida de hasta 24 meses sin intereses o planes extendidos de hasta 60 meses con cuotas muy cómodas. Nos encargamos de toda la gestión administrativa en la clínica de forma rápida y confidencial.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Closing CTA Section -->
+    <section id="reserva" class="cta-closing-section">
+        <div class="section-container cta-box-gradient">
+            <div class="cta-inner-grid">
+                <div class="cta-text-content">
+                    <span class="cta-gold-badge">Acceso de Cortesía</span>
+                    <h2 class="cta-title">Comienza a diseñar tu sonrisa hoy mismo</h2>
+                    <p class="cta-desc">Reserva tu cita de diagnóstico digital 3D valorada en 150€ de forma 100% gratuita y da el primer paso hacia una sonrisa segura, saludable y atractiva.</p>
+                    <div class="cta-trust-items">
+                        <span><i class="fa-solid fa-circle-check"></i> Sin compromiso de permanencia</span>
+                        <span><i class="fa-solid fa-circle-check"></i> Escaneo 3D incluido</span>
+                        <span><i class="fa-solid fa-circle-check"></i> Atención individualizada</span>
+                    </div>
+                </div>
+                <div class="cta-form-container">
+                    <h3 class="form-title">Agendar Valoración Gratuita</h3>
+                    <p class="form-subtitle">Completa el formulario y nos comunicaremos en menos de 24 horas para coordinar tu hora ideal.</p>
+                    
+                    <form id="lead-form" class="lead-form" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Nombre y Apellido</label>
+                            <input type="text" id="name" required placeholder="Ej. Alejandro Pérez">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico</label>
+                            <input type="email" id="email" required placeholder="ejemplo@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Teléfono de Contacto</label>
+                            <input type="tel" id="phone" required placeholder="Ej. +34 600 000 000">
+                        </div>
+                        <div class="form-group">
+                            <label for="treatment">Tratamiento de Interés (Opcional)</label>
+                            <select id="treatment">
+                                <option value="no-decidido">Aún no lo sé / Valoración general</option>
+                                <option value="diseno-sonrisa">Diseño de Sonrisa Digital</option>
+                                <option value="ortodoncia-invisible">Ortodoncia Invisible (Invisalign)</option>
+                                <option value="implantes">Implantología Inmediata</option>
+                                <option value="estetica">Carillas / Estética Dental</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Confirmar Solicitud de Cita <i class="fa-solid fa-check"></i></button>
+                    </form>
+                    
+                    <div id="form-success" class="form-success-message" style="display: none;">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <h4>¡Solicitud Recibida con Éxito!</h4>
+                        <p>Nos pondremos en contacto contigo vía telefónica en las próximas 24 horas hábiles para confirmar tu día y hora de valoración. ¡Gracias por tu confianza!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo"><span class="logo-accent">AURUM</span> DENTAL STUDIO</span>
+                <p>Odontología Estética Boutique de Autor. Cuidado de lujo para tu salud y tu seguridad.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <a href="#experiencia">La Experiencia</a>
+                <a href="#servicios">Tratamientos</a>
+                <a href="#testimonios">Opiniones</a>
+                <a href="#faq">Preguntas Frecuentes</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Av. de la Ilustración 45, Planta 1, 28001 Madrid</p>
+                <p><i class="fa-solid fa-phone"></i> +34 910 000 000</p>
+                <p><i class="fa-solid fa-envelope"></i> info@aurumdentalstudio.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aurum Dental Studio. Todos los derechos reservados. | <a href="#">Política de Privacidad</a> | <a href="#">Aviso Legal</a></p>
+        </div>
+    </footer>
+
+    <!-- Interactive JS Script -->
+    <script>
+        // FAQ Accordion
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const parent = question.parentElement;
+                const isActive = parent.classList.contains('active');
+                
+                // Close all FAQ items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+                
+                // Toggle clicked
+                if (!isActive) {
+                    parent.classList.add('active');
+                }
+            });
+        });
+
+        // Form Submit Handler
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            // Hide the form
+            document.getElementById('lead-form').style.display = 'none';
+            // Show success message
+            document.getElementById('form-success').style.display = 'block';
+        }
+
+        // Mobile Menu Toggle
+        const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+        const mobileMenu = document.querySelector('.mobile-menu');
+
+        mobileMenuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            const icon = mobileMenuToggle.querySelector('i');
+            if (mobileMenu.classList.contains('active')) {
+                icon.className = 'fa-solid fa-xmark';
+            } else {
+                icon.className = 'fa-solid fa-bars';
+            }
+        });
+
+        function toggleMobileMenu() {
+            mobileMenu.classList.remove('active');
+            mobileMenuToggle.querySelector('i').className = 'fa-solid fa-bars';
+        }
+    </script>
+</body>
+</html>
